@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>The Case of the Chosen Course — BSN1B</title>
+<style>
+:root{--bg:#0b1530;--card:#14224a;--tx:#f4efe0;--mut:#a9b3d6;--ln:#2a3c78;--b:#4f86f7;--r:#e0364a;--g:#f2c14e;--ok:#3cc08a;--vi:#9b7be0;--gy:#8f98b8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root{--bg:#f3ead3;--card:#fffaf0;--tx:#13204a;--mut:#56608a;--ln:#d9ccab;--b:#2d5fd1;--r:#c8283c;--g:#c98f10}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:.2em 0}
+h1{font-size:clamp(2rem,6vw,3.6rem)}h2{font-size:clamp(1.4rem,3.4vw,2.1rem)}
+.slide{display:none;max-width:1040px;margin:0 auto;padding:28px 20px 110px;animation:in .45s ease}.slide.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.tag{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);font-weight:600}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:6px 12px;border-radius:99px;font:inherit;font-size:.85rem;cursor:pointer}
+.chip.on{background:var(--tx);color:var(--bg)}
+.stat{display:inline-block;background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:6px 12px;margin:3px 6px 3px 0;font-size:.85rem}
+.stat b{font-variant-numeric:tabular-nums}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.big div{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:14px}.big b{font:700 2rem Georgia,serif;display:block}
+svg{width:100%;height:auto;display:block;overflow:visible}svg text{fill:var(--tx);font:12px system-ui,sans-serif}
+.seg{cursor:pointer;transition:opacity .2s}.dim{opacity:.25}
+#tip{min-height:3.2em;font-size:.9rem;color:var(--mut)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:center;gap:14px;padding:12px 12px calc(12px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--ln)}
+nav button{border:0;background:var(--tx);color:var(--bg);border-radius:99px;padding:9px 18px;font:inherit;cursor:pointer}nav button:disabled{opacity:.3}
+.dots{display:flex;gap:7px}.dots i{width:9px;height:9px;border-radius:9px;background:var(--ln);cursor:pointer}.dots i.on{background:var(--b);width:24px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+small{color:var(--mut)}
+body{background:radial-gradient(circle at 85% -10%,rgba(79,134,247,.25) 0,transparent 45%),var(--bg)}
+.tag{font-family:"Courier New",monospace;color:var(--g)}
+.stamp{display:inline-block;border:3px solid var(--r);color:var(--r);font:700 .78rem "Courier New",monospace;letter-spacing:.2em;padding:3px 10px;transform:rotate(-3deg);margin-bottom:10px}
+.card{border-left:4px solid var(--r)}.card svg{cursor:zoom-in}
+.hero{display:flex;gap:22px;align-items:center;flex-wrap:wrap}.hero svg{width:120px;flex:none}
+nav button{background:var(--r);color:#fff}.dots i.on{background:var(--r)}
+.seg:hover{filter:brightness(1.2)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.grid3 .card{margin:8px 0}.grid3 h3{margin:0 0 10px;font-size:1rem}
+.mb{display:grid;grid-template-columns:96px 1fr 38px;align-items:center;gap:8px;margin:7px 0;font-size:.85rem}.mb i{display:block;height:20px;border-radius:5px}
+</style></head><body>
+<section class="slide on"><div class="hero"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="none" stroke="var(--g)" stroke-width="6"/><line x1="100" y1="100" x2="116" y2="116" stroke="var(--g)" stroke-width="8" stroke-linecap="round"/><path d="M30 95c0-22 12-34 30-34s30 12 30 34z" fill="#000" opacity=".85"/><circle cx="60" cy="48" r="16" fill="#000" opacity=".85"/><circle cx="53" cy="47" r="3" fill="#fff"/><circle cx="67" cy="47" r="3" fill="#fff"/></svg><div><span class="stamp">CASE FILE · BSN1B · CONFIDENTIAL</span><div class="tag">Statistics data story · student survey</div>
+<h1>The Case of the Chosen Course</h1></div></div>
+<p style="max-width:60ch;font-size:1.1rem">Detectives, meet the evidence: 34 students, three suspects (the reasons for choosing the course) and one question: does the reason really matter? There is only one truth behind the data, so let us investigate. Use <b>← →</b> or the buttons below; tap chips and chart elements to explore.</p>
+<div class="big"><div><b>34</b>respondents (tab <i>BSN1B</i>)</div><div><b>74%</b>chose it out of own vision</div><div><b>65%</b>say it is what they envisioned</div><div><b>2.50</b>mean difficulty (1–5)</div></div>
+<div class="card"><b>Which data did I use?</b> The sheet called <i>BSN1B</i> (the tab names are shuffled to protect privacy, so it may not be the real section). I used 4 survey questions:
+<p style="margin:.5em 0">1. <b>Why did you choose this course?</b> (pick 1 of 3 answers)<br>2. <b>Did the course match your expectations?</b> (pick 1 of 4 answers)<br>3. <b>How difficult is your course?</b> (rate 1 to 5)<br>4. <b>How is your learning going?</b> (rate 1 to 5)</p>
+<small>Heads up: only 3 students said "my only option" and 6 said "family decision", so the small groups are only hints, not proof.</small></div>
+<div class="card"><b>Words to know</b>
+<p style="margin:.5em 0"><b>n</b> = number of students.<br><b>Average (mean)</b> = add all the answers, then divide by n.<br><b>Median</b> = the middle answer when you line them up from lowest to highest.<br><b>STDEV (standard deviation)</b> = how spread out the answers are. Small = students answer almost the same. Big = answers are all over the place.<br><b>Correlation (r)</b> = how strongly two things move together. 0 = no link, +1 = perfect upward link, -1 = perfect downward link.</p></div></section>
+
+<section class="slide"><span class="stamp">AT A GLANCE</span><h2>The whole case in 10 seconds</h2><p>No statistics needed. Three pictures, three answers.</p>
+<div class="grid3"><div class="card"><h3>1 · Did it match what they imagined?</h3><div id="waf"></div><p style="margin:.6em 0 0"><span class="sw" style="background:var(--ok)"></span>22 yes &nbsp;<span class="sw" style="background:var(--g)"></span>10 harder &nbsp;<span class="sw" style="background:var(--vi)"></span>1 easier &nbsp;<span class="sw" style="background:var(--gy)"></span>1 plans to shift</p><b>About 2 in 3 students: yes. Each square is one student.</b></div>
+<div class="card"><h3>2 · Does the reason for choosing change learning?</h3>
+<p style="margin:.3em 0"><small>Average learning status (1 to 5)</small></p>
+<div class="mb"><span>Own vision</span><i style="width:69.6%;background:var(--b)"></i><b>3.48</b></div><div class="mb"><span>Only option</span><i style="width:60%;background:var(--r)"></i><b>3.00</b></div><div class="mb"><span>Family decision</span><i style="width:63.4%;background:var(--g)"></i><b>3.17</b></div><b>Barely. The bars are almost equal.</b></div>
+<div class="card"><h3>3 · Do harder courses mean better learning?</h3><div style="font:700 4rem/1 Georgia,serif;color:var(--ok)">↗</div><p style="margin:.3em 0">Students who rate the course harder also tend to rate their learning higher (r = +0.37).</p><b>A small upward link, not a rule.</b></div></div></section>
+<section class="slide"><div class="tag">Case 1 · Visualization 1 · 100% stacked bar</div><h2>Does the reason for choosing predict whether the course met expectations?</h2>
+<div class="card"><div class="chips" id="o1"><button class="chip on" data-m="r">By reason (suspects)</button><button class="chip" data-m="e">By expectation (as in your sheet)</button></div><div class="chips" id="c1"><button class="chip on" data-m="p">Show %</button><button class="chip" data-m="n">Show counts</button></div><div id="v1"></div><div id="leg1" class="chips"></div><div id="tip">Hover or tap a segment.</div></div>
+<div class="card"><b>What am I looking at?</b> Each bar is a group of students, grouped by <i>why</i> they chose the course. The colours show whether the course turned out the way they expected.
+<p><span class="stat">Own vision: <b>17 of 25 (68%)</b> say "it is what I imagined"</span><span class="stat">Family decision: <b>4 of 6 (67%)</b></span><span class="stat">Only option: <b>1 of 3 (33%)</b></span></p>
+<p><b>What do I notice?</b> Students who chose the course themselves and students whose family chose it answer almost the same: about 2 out of 3 say it matches what they imagined. The "only option" group looks lower, but that is just 1 student out of 3. Also, 8 of the 25 own-vision students (32%) said the course is <i>harder</i> than they thought, compared with 1 of 6 (17%) in the family group.</p>
+<p><b>What does it mean?</b> Wanting a course does not make it feel easy. Even students who really wanted it can be surprised by the workload. So the school should give <i>every</i> student an honest preview of how heavy the course is.</p>
+<p><b>Careful!</b> Some groups are tiny, so one student changes the percentage a lot. Treat this as a hint, not proof.</p></div></section>
+
+<section class="slide"><div class="tag">Case 2 · Visualization 2 · Means with spread</div><h2>Is a motivated student's course easier or learning better?</h2>
+<div class="card"><div class="chips" id="o2"><button class="chip on" data-m="s">Simple view</button><button class="chip" data-m="d">Detailed (median, spread, each student)</button></div><div class="chips" id="c2"><button class="chip on" data-m="1">Difficulty</button><button class="chip" data-m="2">Learning status</button></div><div id="v2"></div><div id="cap2" style="margin-top:8px;font-weight:600"></div><small>Simple view: bar height = average (scale 1 to 5), dashed line = overall average. Detailed view adds ±1 STDEV whiskers, each student (dots) and the median (◆).</small></div>
+<div class="card"><b>What am I looking at?</b> Each bar is the <b>average</b> rating of one group (1 to 5). The simple view shows just the averages. The detailed view adds the median and the spread.
+<p><span class="stat">Average difficulty: <b>2.56 / 2.33 / 2.33</b></span><span class="stat">Median: <b>2 / 3 / 2</b></span><span class="stat">STDEV: <b>0.87 / 1.15 / 0.52</b></span><br><span class="stat">Average learning: <b>3.48 / 3.00 / 3.17</b></span><span class="stat">Median: <b>3 / 3 / 3</b></span><span class="stat">STDEV: <b>0.92 / 1.00 / 0.41</b></span><small style="display:block">Order: own vision / only option / family decision. All numbers come from your pivot tables. Overall: difficulty 2.50, learning 3.38.</small></p>
+<p><b>What do I notice?</b> The three bars are almost the same height. Students who chose the course themselves are a little higher (about 0.2 on difficulty and 0.3 to 0.5 on learning), but the middle answer for learning is 3 for every group. The family group answers are the most alike (STDEV 0.41), while the "only option" group answers differ the most (STDEV about 1.0).</p>
+<p><b>What does it mean?</b> Why a student chose the course does not change much about how hard it feels or how well they say they are learning.</p>
+<p><b>Careful!</b> Two groups are very small (3 and 6 students), so their averages can jump around with just one different answer.</p></div></section>
+
+<section class="slide"><div class="tag">Case 3 · Visualization 3 · Scatter with trend line</div><h2>When the course feels tougher, does learning status rise?</h2>
+<div class="card"><div class="chips" id="c3"><button class="chip on" data-m="t">Trend line on</button><button class="chip" data-m="f">Trend line off</button></div><div id="v3"></div><div id="leg3" class="chips"></div><small>Dots are jittered slightly so overlapping students stay visible. Colours = reason for choosing.</small></div>
+<div class="card"><b>What am I looking at?</b> Each dot is one student. Left to right = how <i>difficult</i> they rate the course. Bottom to top = how they rate their <i>learning</i>. The dashed line shows the overall direction of the dots.
+<p><span class="stat">Correlation r = <b>+0.37</b></span><span class="stat">Line goes up about <b>0.4</b> learning points for every +1 difficulty point</span><span class="stat">p = <b>.034</b></span></p>
+<p><b>What do I notice?</b> The dots drift from the lower-left to the upper-right. Students who rate the course as harder also tend to rate their learning higher. An r of +0.37 means a <i>weak to medium</i> link. The p of .034 means a pattern this strong would show up by pure luck only about 3 times in 100 if there were really no link.</p>
+<p><b>What does it mean?</b> Challenge and learning seem to go together. Maybe students who find the course demanding are also the ones putting in more effort.</p>
+<p><b>Careful!</b> A link is not a cause. Harder courses do not automatically make you learn more. One student (difficulty 5, learning 5) pulls the line up a bit. Also, please double check what the 1 to 5 difficulty scale means in your questionnaire (is 5 very hard or very easy?).</p></div></section>
+
+<section class="slide"><span class="stamp" style="font-size:1.2rem">CASE CLOSED</span><div class="tag">Wrap-up</div><h2>The verdict: what the data actually say</h2>
+<div class="card"><p><b>1.</b> About 2 out of 3 students say the course is what they imagined, whether they chose it themselves or their family did.</p><p><b>2.</b> The reason for choosing the course barely changes the averages: difficulty (2.56 / 2.33 / 2.33) and learning (3.48 / 3.00 / 3.17) are close.</p><p><b>3.</b> One real pattern: students who rate the course harder also rate their learning a bit higher (r = +0.37).</p><p><b>What the school can do:</b> show every student what the workload really looks like, check in on the few who said "only option", and see challenge as part of learning.</p><p><small>Limits: only 34 students, one section, answers are self-rated, and some groups are very small. This is a first look, not a final answer.</small></p></div></section>
+
+<nav><button id="pv">← Back</button><div class="dots" id="dots"></div><button id="nx">Next →</button></nav>
+<script>
+const D={"pts": [[0, 0, 3, 4], [0, 1, 2, 4], [2, 0, 3, 3], [0, 0, 2, 3], [0, 0, 3, 5], [0, 0, 3, 4], [0, 0, 5, 5], [2, 0, 3, 3], [1, 0, 3, 4], [0, 1, 2, 3], [0, 0, 2, 2], [0, 1, 2, 3], [0, 0, 2, 5], [0, 1, 2, 3], [1, 1, 1, 3], [0, 0, 4, 4], [0, 0, 3, 4], [0, 1, 3, 3], [0, 1, 1, 3], [0, 0, 2, 4], [0, 1, 2, 2], [0, 1, 2, 3], [2, 0, 2, 3], [0, 0, 2, 4], [0, 0, 2, 3], [2, 1, 2, 3], [0, 0, 3, 3], [2, 0, 2, 3], [0, 0, 3, 5], [0, 0, 3, 3], [0, 0, 4, 3], [0, 0, 2, 2], [2, 2, 2, 4], [1, 3, 3, 2]], "sl": 0.378, "ic": 2.438},pts=D.pts,RN=["Own vision (n=25)","Only option (n=3)","Family decision (n=6)"],RC=["var(--b)","var(--r)","var(--g)"];
+const EN=["As envisioned","Harder than thought","Easier / disappointed","Plans to shift"],EC=["var(--ok)","var(--g)","var(--vi)","var(--gy)"];
+const S=document.querySelectorAll(".slide"),dots=document.getElementById("dots");let cur=0;
+S.forEach((_,i)=>{const d=document.createElement("i");d.onclick=()=>go(i);dots.append(d)});
+function go(i){cur=Math.max(0,Math.min(S.length-1,i));S.forEach((s,j)=>s.classList.toggle("on",j==cur));[...dots.children].forEach((d,j)=>d.classList.toggle("on",j==cur));pv.disabled=cur==0;nx.disabled=cur==S.length-1;scrollTo(0,0)}
+pv.onclick=()=>go(cur-1);nx.onclick=()=>go(cur+1);onkeydown=e=>{if(e.key=="ArrowRight")go(cur+1);if(e.key=="ArrowLeft")go(cur-1)};
+function chips(id,fn){const b=document.querySelectorAll("#"+id+" .chip");b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.classList.remove("on"));x.classList.add("on");fn(x.dataset.m)})}
+const tip=document.getElementById("tip");
+/* V1 */
+let m1="p",mo="r",hl=null;
+function v1(){const byR=mo=="r",W=760,L=190,H=38,G=22,rows=byR?[0,2,1]:[0,1,2,3],SC=byR?EC:RC,SN=byR?EN:RN,ns=byR?4:3,k=byR?0:1,j=byR?1:0;
+const mx=Math.max(...rows.map(r=>pts.filter(p=>p[k]==r).length));let o=`<svg viewBox="0 0 ${W} ${rows.length*(H+G)+30}">`;
+rows.forEach((r,i)=>{const y=10+i*(H+G),rw=pts.filter(p=>p[k]==r),tot=rw.length;let x=L;let lab=byR?RN[r]:EN[r]+` (n=${tot})`;if(lab.length>30)lab=lab.slice(0,29)+"…";
+o+=`<text x="${L-10}" y="${y+H/2+4}" text-anchor="end">${lab}</text>`;
+for(let s=0;s<ns;s++){const c=rw.filter(p=>p[j]==s).length;if(!c)continue;const w=(W-L)*(m1=="p"?c/tot:c/mx);
+o+=`<rect class="seg ${hl!==null&&hl!=s?"dim":""}" x="${x}" y="${y}" width="${w}" height="${H}" rx="4" fill="${SC[s]}" data-r="${r}" data-s="${s}" data-c="${c}" data-t="${tot}"/>`;
+if(w>34)o+=`<text x="${x+w/2}" y="${y+H/2+4}" text-anchor="middle" style="fill:#fff;font-weight:700">${m1=="p"?Math.round(100*c/tot)+"%":c}</text>`;x+=w}});
+if(m1=="n")o+=`<text x="${L}" y="${rows.length*(H+G)+22}" style="fill:var(--mut)">bar length = headcount (scaled to the largest row, ${mx})</text>`;
+document.getElementById("v1").innerHTML=o+"</svg>";
+document.querySelectorAll("#v1 .seg").forEach(s=>{const f=()=>{const{r,s:q,c,t}=s.dataset,rl=byR?RN[r]:EN[r];tip.innerHTML=`<b>${rl}</b> → ${SN[q]}: <b>${c}</b> of ${t} students (${(100*c/t).toFixed(1)}%)`};s.onmouseenter=f;s.onclick=f});
+const lg=document.getElementById("leg1");lg.innerHTML=SN.map((e,i)=>`<button class="chip ${hl===i?"on":""}" data-e="${i}"><span class="sw" style="background:${SC[i]}"></span>${e}</button>`).join("");
+lg.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{const e=+b.dataset.e;hl=hl===e?null:e;v1()})}
+chips("c1",m=>{m1=m;v1()});chips("o1",m=>{mo=m;hl=null;v1()});v1();
+/* V2 */
+let m2=1,vw="s";const MED=[[2,3,2],[3,3,3]],GM=[2.5,3.38],CAP=["Bars are almost the same height: how hard students find the course hardly depends on why they chose it.","Learning status is also similar across groups. Own-vision students are a little higher, but not by much."];
+function v2(){const W=760,Hh=300,T=30,B=70,L=44,pw=(W-L)/3,sm=vw=="s",y=v=>T+(Hh-T-B)*(1-(v-1)/4);let o=`<svg viewBox="0 0 ${W} ${Hh}">`;
+for(let v=1;v<=5;v++)o+=`<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--ln)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+[0,1,2].forEach((r,i)=>{const a=pts.filter(p=>p[0]==r).map(p=>p[1+m2+1]),n=a.length,mu=a.reduce((s,v)=>s+v,0)/n,sd=Math.sqrt(a.reduce((s,v)=>s+(v-mu)**2,0)/(n-1)),cx=L+pw*i+pw/2,bw=sm?130:90;
+o+=`<rect x="${cx-bw/2}" y="${y(mu)}" width="${bw}" height="${y(1)-y(mu)}" rx="6" fill="${RC[r]}" opacity=".88"><title>${RN[r]}: average ${mu.toFixed(2)}, median ${MED[m2-1][r]}, STDEV ${sd.toFixed(2)}</title></rect>`;
+if(!sm){const u=y(Math.min(5,mu+sd)),d=y(Math.max(1,mu-sd));o+=`<line x1="${cx}" x2="${cx}" y1="${u}" y2="${d}" stroke="var(--tx)" stroke-width="2"/><line x1="${cx-10}" x2="${cx+10}" y1="${u}" y2="${u}" stroke="var(--tx)" stroke-width="2"/><line x1="${cx-10}" x2="${cx+10}" y1="${d}" y2="${d}" stroke="var(--tx)" stroke-width="2"/>`;
+a.forEach((v,k)=>o+=`<circle cx="${cx+((k*37%11)-5)*6.5}" cy="${y(v)}" r="4" fill="var(--bg)" stroke="var(--tx)" opacity=".8"/>`);const md=y(MED[m2-1][r]);o+=`<path d="M${cx+bw/2-4} ${md}l9 -8l9 8l-9 8z" fill="var(--tx)" stroke="var(--bg)"/>`}
+o+=`<text x="${cx}" y="${y(mu)-10}" text-anchor="middle" style="font-weight:700;font-size:${sm?22:14}px">${sm?"":"avg "}${mu.toFixed(2)}</text><text x="${cx}" y="${Hh-38}" text-anchor="middle">${RN[r].split(" (")[0]}</text><text x="${cx}" y="${Hh-22}" text-anchor="middle" style="fill:var(--mut)">${sm?"n="+n:"n="+n+" · median "+MED[m2-1][r]+" · STDEV "+sd.toFixed(2)}</text>`});
+o+=`<line x1="${L}" x2="${W}" y1="${y(GM[m2-1])}" y2="${y(GM[m2-1])}" stroke="var(--tx)" stroke-dasharray="6 5" stroke-width="2"/><text x="${W}" y="${y(GM[m2-1])-6}" text-anchor="end" style="font-weight:700">overall avg ${GM[m2-1]}</text>`;
+document.getElementById("v2").innerHTML=o+"</svg>";document.getElementById("cap2").textContent=CAP[m2-1]}
+chips("c2",m=>{m2=+m;v2()});chips("o2",m=>{vw=m;v2()});v2();
+/* V3 */
+let tl=true,hid=new Set;
+function v3(){const W=760,Hh=340,L=50,B=44,T=16,x=v=>L+(W-L-20)*(v-.5)/5,y=v=>T+(Hh-T-B)*(1-(v-1.5)/4);let o=`<svg viewBox="0 0 ${W} ${Hh}">`;
+for(let v=1;v<=5;v++)o+=`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${Hh-B}" stroke="var(--ln)"/><text x="${x(v)}" y="${Hh-B+18}" text-anchor="middle">${v}</text>`;
+for(let v=2;v<=5;v++)o+=`<line x1="${L}" x2="${W-20}" y1="${y(v)}" y2="${y(v)}" stroke="var(--ln)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+o+=`<text x="${W/2}" y="${Hh-6}" text-anchor="middle" style="fill:var(--mut)">Difficulty of your course →</text><text transform="translate(12 ${Hh/2}) rotate(-90)" text-anchor="middle" style="fill:var(--mut)">General status of learning →</text>`;
+if(tl)o+=`<line x1="${x(1)}" y1="${y(D.ic+D.sl)}" x2="${x(5)}" y2="${y(D.ic+5*D.sl)}" stroke="var(--tx)" stroke-width="2.5" stroke-dasharray="7 5"/>`;
+pts.forEach((p,k)=>{if(hid.has(p[0]))return;const jx=((k*7%9)-4)*4.5,jy=((k*5%7)-3)*4.5;o+=`<circle cx="${x(p[2])+jx}" cy="${y(p[3])+jy}" r="8" fill="${RC[p[0]]}" opacity=".78" stroke="var(--card)" stroke-width="1.5"><title>${RN[p[0]]} · difficulty ${p[2]}, learning ${p[3]}</title></circle>`});
+document.getElementById("v3").innerHTML=o+"</svg>"}
+document.getElementById("leg3").innerHTML=RN.map((n,i)=>`<button class="chip on" data-r="${i}"><span class="sw" style="background:${RC[i]}"></span>${n}</button>`).join("");
+document.querySelectorAll("#leg3 .chip").forEach(b=>b.onclick=()=>{const r=+b.dataset.r;hid.has(r)?hid.delete(r):hid.add(r);b.classList.toggle("on");v3()});
+chips("c3",m=>{tl=m=="t";v3()});v3();{const cnt=[0,1,2,3].map(e=>pts.filter(p=>p[1]==e).length);let k=0,o='<svg viewBox="0 0 208 84">';cnt.forEach((c,e)=>{for(let q=0;q<c;q++,k++)o+=`<rect x="${(k%10)*20.6}" y="${Math.floor(k/10)*20.6}" width="18" height="18" rx="4" fill="${EC[e]}"><title>${EN[e]}</title></rect>`});document.getElementById("waf").innerHTML=o+"</svg>"}
+go(0);
+</script></body></html>
